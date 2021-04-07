@@ -1,5 +1,3 @@
-Welcome to the human-centered-design-2021 wiki!
-
 This page is an overview of my tests I did with Marijn.
 
 ## Test 1
