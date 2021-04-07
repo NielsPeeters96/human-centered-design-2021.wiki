@@ -1,4 +1,4 @@
-This page is an overview of my tests I did with Marijn.
+This page is an overview of tests I did with Marijn.
 
 ## Test 1
 - Hoe bedient u de computer, maakt u daarbij gebruik van de muis of alleen het toetsenbord?
