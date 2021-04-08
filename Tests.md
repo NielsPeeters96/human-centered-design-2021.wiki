@@ -47,3 +47,6 @@ Wat zijn je huidige knelpunten bij de websites die je vaak gebruikt?
 6. Maakt marijn gebruik van chrome extensies om zijn werk te doen? Bijvoorbeeld Keyboard-Surfing(8) voor chrome?
 
 7. Welke toetsen zijn “RESERVED”?
+
+https://sjorswijsman.github.io/human-centered-design-2021/week-1/index.html
+https://festive-kepler-2a8568.netlify.app/
