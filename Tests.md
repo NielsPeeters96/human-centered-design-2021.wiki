@@ -50,3 +50,20 @@ Wat zijn je huidige knelpunten bij de websites die je vaak gebruikt?
 
 https://sjorswijsman.github.io/human-centered-design-2021/week-1/index.html
 https://festive-kepler-2a8568.netlify.app/
+
+
+## Test 3
+Marijn geeft aan dat hij eerder dan 08:00 uur met de trein reist
+Met de pijltjes het station kiezen
+
+Zorg dat de kaartjes ook klikbaar zijn
+
+J is naar beneden
+K is omhoog
+
+Naar werk is huidige tijd + 1 uur
+
+VIM toetsen gebruikt die regelmatig
+
+Middelste knoppen zijn wat handiger voor Marijn dan knoppen aan de zijkant
+Onderste knoppen zijn helemaal fijn om te bereiken en je ziet dat hij daar snel op klikt
